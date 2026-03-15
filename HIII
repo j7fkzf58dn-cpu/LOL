@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+h1{
+font-size:34px;
+text-shadow:2px 2px 8px black;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:12px;
+margin:10px;
+cursor:pointer;
+}
+
+#yes{
+background:#2ecc71;
+color:white;
+}
+
+#no{
+background:#e74c3c;
+color:white;
+}
+
+#result img{
+width:420px;   /* BIG bouquet */
+max-width:90%;
+margin-top:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Do you like me? ❤️</h1>
+
+<button onclick="yesAnswer()">Yes</button>
+<button onclick="noAnswer()">No</button>
+
+<div id="result"></div>
+
+<script>
+
+function yesAnswer(){
+document.getElementById("result").innerHTML =
+"<h2>You made me the happiest person 💖</h2>" +
+"<img src='https://images.unsplash.com/photo-1561181286-d5c4b1f5d5d5'>";
+}
+
+function noAnswer(){
+document.getElementById("result").innerHTML =
+"<h2>Oh no... 💔</h2>" +
+"<img src='https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg'>" +
+"<p>Sad cat still brought flowers 😿💐</p>";
+}
+
+</script>
+
+</body>
+</html>
